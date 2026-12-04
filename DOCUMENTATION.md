@@ -2,7 +2,8 @@
 
 You can see below the API reference of this module.
 
-### `Describe(message, fn)`
+### `Describe(message, fn)` <sup><small><kbd>function</kbd></small></sup>
+
 Creates a new `Describe` instance.
 
 To change the default configuration, you can override the `tester` fields:
@@ -13,8 +14,7 @@ let tester = require("tester")
 
 #### Colors
 
-`tester` uses [`color-it`](https://github.com/IonicaBizau/node-color-it)
-to color the messages. You can use any available color name (defaults are listed):
+`tester` uses [`color-it`](https://github.com/IonicaBizau/node-color-it) to color the messages. You can use any available color name (defaults are listed):
 
  - `colors` (Object):
    - `it` (Object)
@@ -52,44 +52,44 @@ You can override any of the following fields
    - `describe (message)`
 
 #### Params
-
 - **String** `message`: The `Describe` message.
 - **Function** `fn`: The callback function.
 
-### `run(fn)`
+### `run(fn)` <sup><small><kbd>function</kbd></small></sup>
+
 Runs the tests from this group.
 
 #### Params
-
 - **Function** `fn`: The callback function.
 
-### `expect()`
+### `expect()` <sup><small><kbd>function</kbd></small></sup>
+
 This is a wrapper around the `expect` package.
 
 #### Return
 - **Expect** The `Expect` result.
 
-### `it(what, fn)`
+### `it(what, fn)` <sup><small><kbd>function</kbd></small></sup>
+
 Adds a new test in the describe queue.
 
 #### Params
-
 - **String** `what`: The test message.
 - **Function** `fn`: The callback function.
 
-### `should(what, fn)`
+### `should(what, fn)` <sup><small><kbd>function</kbd></small></sup>
+
 Adds a new test in the describe queue prefixing the message with *should*.
 
 #### Params
-
 - **String** `what`: The test message.
 - **Function** `fn`: The callback function.
 
-### `describe(what, fn)`
+### `describe(what, fn)` <sup><small><kbd>function</kbd></small></sup>
+
 Groups more tests together.
 
 #### Params
-
 - **String** `what`: The describe message.
 - **Function** `fn`: The callback function.
 
